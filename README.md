@@ -17,9 +17,9 @@ Entry for [Undervisited Radar: Rank the Next Roblox Breakout](https://make.fun/b
 
 ## Results on the 12 public practice snapshots
 
-House checker scores (dev bar 0.4): ex1 1.000, p01 0.613, p02 0.613, p03 0.442, p04 0.433, p05 0.454, p06 0.429, p07 0.519, p08 0.767, p09 0.328 (fails 0.4, passes 0.2), p10–p12 1.000 (empty weeks, correctly answered empty). Dev points 92/100.
+House checker scores (dev bar 0.4): ex1 1.000, p01 0.613, p02 0.613, p03 0.442, p04 0.433, p05 0.454, p06 0.429, p07 0.519, p08 0.778, p09 0.332 (fails 0.4, passes 0.2), p10–p12 1.000 (empty weeks, correctly answered empty). Pass counts: 13/13 at bar 0.2, 12/13 at 0.4, 6/12 practice snapshots at 0.6. Dev points 92/100.
 
-Deterministic (byte-identical on re-run), ~60 ms per snapshot including interpreter start (cap 2,000 ms).
+Deterministic (byte-identical on re-run). Runs well inside the 2-second cap per snapshot.
 
 ## Run it
 
